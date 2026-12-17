@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOIR Creative Co. — Bağımsız Reklam Ajansı</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="NOIR ana sayfa">
+      <span class="brand-mark">N</span>
+      <span class="brand-copy"><strong>NOIR</strong><small>CREATIVE CO.</small></span>
+    </a>
+
+    <nav class="nav" aria-label="Ana navigasyon">
+      <button class="nav-item active" data-view="Kampanya Özeti">
+        <svg viewBox="0 0 24 24"><path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z"/></svg>
+        <span>Kampanya Özeti</span>
+      </button>
+      <button class="nav-item" data-view="Kampanyalar">
+        <svg viewBox="0 0 24 24"><path d="M3 7.5h7l2 2h9v9H3v-11Zm0 0V5h7l2 2h9"/></svg>
+        <span>Kampanyalar</span>
+        <b>12</b>
+      </button>
+      <button class="nav-item" data-view="Kreatif Stüdyo">
+        <svg viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z"/></svg>
+        <span>Kreatif Stüdyo</span>
+      </button>
+      <button class="nav-item" data-view="Medya Planı">
+        <svg viewBox="0 0 24 24"><path d="M5 20V10m5 10V4m5 16v-7m5 7V7"/></svg>
+        <span>Medya Planı</span>
+      </button>
+      <button class="nav-item" data-view="Raporlar">
+        <svg viewBox="0 0 24 24"><path d="M20 11.5A8.5 8.5 0 0 1 11.5 20H4l2.1-3.2A8.5 8.5 0 1 1 20 11.5Z"/></svg>
+        <span>Raporlar</span>
+      </button>
+      <button class="nav-item" data-view="Müşteriler">
+        <svg viewBox="0 0 24 24"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20m6-9a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm6-6.5a3.5 3.5 0 0 1 0 6.8m2 3.2a3.5 3.5 0 0 1 2 3.2V20"/></svg>
+        <span>Müşteriler</span>
+      </button>
+      <button class="nav-item" data-view="Hakkında">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
+        <span>Hakkında</span>
+      </button>
+      <button class="nav-item" data-view="Ayarlar">
+        <svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8-3.5v-2l-2-.5-.5-1.2.9-1.8-1.4-1.4-1.8.9-1.2-.5L13 3h-2l-.5 2.5-1.2.5-1.8-.9-1.4 1.4.9 1.8-.5 1.2-2 .5v2l2 .5.5 1.2-.9 1.8 1.4 1.4 1.8-.9 1.2.5L11 21h2l.5-2.5 1.2-.5 1.8.9 1.4-1.4-.9-1.8.5-1.2 2-.5Z"/></svg>
+        <span>Ayarlar</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="profile" id="profileButton">
+        <span class="avatar">DS</span>
+        <span class="profile-copy"><strong>Dila Şahin</strong><small>Kreatif Direktör</small></span>
+        <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">AJANS KONTROL MERKEZİ <span class="date-label">• 17 ARALIK 2026</span></p>
+        <h1 id="pageTitle">Kampanya Özeti</h1>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" aria-label="Bildirimler" id="notificationButton">
+          <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Zm-8 12h4"/></svg>
+          <span class="notification-dot"></span>
+        </button>
+        <button class="primary-btn" id="newProjectButton">
+          <span>Kampanya Oluştur</span>
+          <b>+</b>
+        </button>
+      </div>
+    </header>
+
+    <section class="content" id="dashboardContent">
+      <section class="agency-intro" aria-labelledby="agencyHeadline">
+        <div class="agency-intro-copy">
+          <p class="agency-kicker">BAĞIMSIZ REKLAM AJANSI <span>•</span> İSTANBUL</p>
+          <h2 id="agencyHeadline">Fikirleri markaya,<br>markaları harekete dönüştürüyoruz.</h2>
+          <p>Strateji, yaratıcı üretim ve performans pazarlaması tek çatı altında.</p>
+          <button class="intro-link" id="servicesButton">Ajans hizmetlerini keşfet <span>↘</span></button>
+        </div>
+        <div class="agency-intro-mark" aria-label="NOIR Creative Company bağımsız reklam ajansı">
+          <span class="agency-symbol">N<span>/</span></span>
+          <strong>NOIR</strong>
+          <small>CREATIVE COMPANY<br>INDEPENDENT BY DESIGN</small>
+          <div class="agency-disciplines"><span>STRATEJİ</span><i></i><span>KREATİF</span><i></i><span>PERFORMANS</span></div>
+        </div>
+      </section>
+
+      <div class="metrics">
+        <article class="metric-card">
+          <div class="metric-head"><span>Aktif Reklam Seti</span><small class="trend up">↗ 3 yeni</small></div>
+          <strong>12</strong>
+          <div class="mini-bars" aria-label="Aktif reklam setleri grafiği">
+            <i style="height:38%"></i><i style="height:52%"></i><i style="height:46%"></i><i style="height:68%"></i><i style="height:61%"></i><i style="height:84%"></i><i style="height:72%"></i><i style="height:96%"></i>
+          </div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-head"><span>Reklam Harcaması</span><small class="trend up">Bütçenin %68’i</small></div>
+          <strong>₺428<span>K</span></strong>
+          <div class="sparkline">
+            <svg viewBox="0 0 220 54" preserveAspectRatio="none"><path d="M1 43 C30 47,38 24,62 31 S95 48,119 31 S156 12,174 20 S203 22,219 5"/></svg>
+          </div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-head"><span>Reklam Getirisi (ROAS)</span><small class="trend up">↗ %18.6</small></div>
+          <strong>4.8<span>x</span></strong>
+          <div class="progress-row"><span>Hedef</span><div><i style="width:80%"></i></div><b>6.0x</b></div>
+        </article>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="panel performance-panel">
+          <div class="panel-header">
+            <div><p class="eyebrow">SON 6 AY • TÜM KANALLAR</p><h2>Reklam Performansı</h2></div>
+            <button class="select-btn" id="periodButton">Son 6 Ay <span>⌄</span></button>
+          </div>
+          <div class="chart-wrap">
+            <div class="chart-y"><span>₺500K</span><span>₺375K</span><span>₺250K</span><span>₺125K</span><span>₺0</span></div>
+            <div class="chart">
+              <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div>
+              <svg viewBox="0 0 660 210" preserveAspectRatio="none" aria-label="Altı aylık reklam geliri grafiği">
+                <defs>
+                  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#172d46" stop-opacity=".16"/>
+                    <stop offset="100%" stop-color="#172d46" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path class="area" d="M0 174 C55 160,75 148,110 151 S175 125,220 132 S285 95,330 104 S395 68,440 78 S505 52,550 58 S610 28,660 36 L660 210 L0 210 Z"/>
+                <path class="line" d="M0 174 C55 160,75 148,110 151 S175 125,220 132 S285 95,330 104 S395 68,440 78 S505 52,550 58 S610 28,660 36"/>
+                <g class="dots"><circle cx="110" cy="151" r="4"/><circle cx="220" cy="132" r="4"/><circle cx="330" cy="104" r="4"/><circle cx="440" cy="78" r="4"/><circle cx="550" cy="58" r="4"/><circle cx="660" cy="36" r="5"/></g>
+              </svg>
+              <div class="chart-x"><span>Tem</span><span>Ağu</span><span>Eyl</span><span>Eki</span><span>Kas</span><span>Ara</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel projects-panel">
+          <div class="panel-header">
+            <div><p class="eyebrow">YAYINDA • 4 KAMPANYA</p><h2>Canlı Kampanyalar</h2></div>
+            <button class="text-btn" id="viewAllButton">Tüm Kampanyalar →</button>
+          </div>
+          <div class="project-list">
+            <button class="project-row">
+              <span class="project-icon">VC</span>
+              <span class="project-info"><strong>Vento Coffee / Kış Menüsü</strong><small>Instagram & TikTok • 8 gün kaldı</small></span>
+              <span class="status in-progress">Devam Ediyor</span>
+            </button>
+            <button class="project-row">
+              <span class="project-icon">LM</span>
+              <span class="project-info"><strong>Luma Skin / Yeni Seri</strong><small>Meta Ads • Kreatif onayı</small></span>
+              <span class="status review">İncelemede</span>
+            </button>
+            <button class="project-row">
+              <span class="project-icon">FA</span>
+              <span class="project-info"><strong>Forma Active / Kış Koşusu</strong><small>YouTube • 12–26 Ara</small></span>
+              <span class="status completed">Tamamlandı</span>
+            </button>
+            <button class="project-row">
+              <span class="project-icon">MO</span>
+              <span class="project-info"><strong>Mori Home / Evde Yenilen</strong><small>Google Ads • 15–31 Ara</small></span>
+              <span class="status in-progress">Devam Ediyor</span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <article class="panel activity-panel">
+        <div class="panel-header">
+          <div><p class="eyebrow">ÜRETİM TAKVİMİ</p><h2>Yaklaşan Kreatif Teslimler</h2></div>
+          <button class="text-btn" id="calendarButton">İçerik Takvimi →</button>
+        </div>
+        <div class="event-grid">
+          <button class="event-card" data-event="Vento Reels çekimi">
+            <span class="date-box"><b>18</b><small>ARA</small></span>
+            <span><small>11:00 • Video prodüksiyon</small><strong>Vento Reels çekimi</strong><em>3 dikey video • Kreatif ekip</em></span>
+          </button>
+          <button class="event-card" data-event="Luma kampanya yayını">
+            <span class="date-box"><b>21</b><small>ARA</small></span>
+            <span><small>16:00 • Meta Ads</small><strong>Luma kampanya yayını</strong><em>Story + carousel • 4 varyasyon</em></span>
+          </button>
+          <button class="event-card" data-event="Mori arama reklamları">
+            <span class="date-box"><b>24</b><small>ARA</small></span>
+            <span><small>13:30 • Google Ads</small><strong>Mori arama reklamları</strong><em>Metin onayı • 6 başlık</em></span>
+          </button>
+        </div>
+      </article>
+
+      <section class="services-section" id="agencyServices">
+        <div class="services-heading">
+          <div><p class="eyebrow">NOIR NE YAPAR?</p><h2>Markanın ihtiyacına göre, baştan sona.</h2></div>
+          <span>BAĞIMSIZ • ÇOK DİSİPLİNLİ • SONUÇ ODAKLI</span>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01 / STRATEJİ</span>
+            <h3>Marka & İletişim</h3>
+            <p>Konumlandırma, hedef kitle içgörüsü ve kampanya fikrini aynı stratejide buluştururuz.</p>
+            <span class="service-arrow">↗</span>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02 / KREATİF</span>
+            <h3>İçerik & Prodüksiyon</h3>
+            <p>Platforma uygun görsel dünya, sosyal içerik, reklam filmi ve yaratıcı metin üretiriz.</p>
+            <span class="service-arrow">↗</span>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03 / PERFORMANS</span>
+            <h3>Medya & Optimizasyon</h3>
+            <p>Medya planı, reklam yönetimi ve ölçümlemeyle yaratıcı işi somut sonuca taşırız.</p>
+            <span class="service-arrow">↗</span>
+          </article>
+        </div>
+        <div class="agency-signoff"><span>NOIR CREATIVE CO.</span><span>İyi fikir, doğru iş ortağıyla büyür.</span><button id="contactAgencyButton">Birlikte çalışalım <b>→</b></button></div>
+      </section>
+    </section>
+    <section class="content view-content" id="viewContent" hidden></section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><p class="eyebrow">YENİ KAMPANYA</p><h2 id="modalTitle">Reklam Kampanyası Oluştur</h2></div><button class="close-btn" id="closeModal" aria-label="Kapat">×</button></div>
+      <div id="modalDetail" hidden></div>
+      <form id="projectForm">
+        <label>Kampanya adı<input name="name" placeholder="Örn. Yaz Koleksiyonu Lansmanı" required></label>
+        <label>Marka<input name="brand" placeholder="Örn. Vento Coffee" required></label>
+        <label>Reklam kanalı<select name="channel"><option>Instagram & Facebook</option><option>TikTok Ads</option><option>Google Ads</option><option>YouTube Ads</option><option>LinkedIn Ads</option></select></label>
+        <label>Günlük bütçe (₺)<input name="budget" type="number" min="1" placeholder="2500" required></label>
+        <label class="brief-only" hidden>E-posta<input name="email" type="email" placeholder="isim@sirket.com"></label>
+        <label class="brief-only" hidden>İhtiyacınızı anlatın<textarea name="message" rows="3" placeholder="Hedefinizi, takvimi ve varsa özel notlarınızı yazın"></textarea></label>
+        <button class="primary-btn submit-btn" type="submit">Kampanyayı Oluştur <b>→</b></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="popover" id="notificationPopover" hidden>
+    <div class="popover-head"><strong>Bildirimler</strong><button class="plain-button" data-action="clear-notifications">Tümünü okundu işaretle</button></div>
+    <button class="notification-item" data-view="Kampanyalar"><span class="notification-mark"></span><span><strong>Luma Skin kreatif onayı bekliyor</strong><small>Bugün • Kampanya</small></span></button>
+    <button class="notification-item" data-view="Kreatif Stüdyo"><span class="notification-mark"></span><span><strong>Vento Reels çekimi yaklaşıyor</strong><small>18 Ara • Üretim takvimi</small></span></button>
+    <button class="notification-item" data-view="Raporlar"><span class="notification-mark"></span><span><strong>Haftalık performans raporu hazır</strong><small>Dün • Raporlar</small></span></button>
+  </div>
+  <div class="popover profile-popover" id="profilePopover" hidden>
+    <strong>Dila Şahin</strong><small>Kreatif Direktör • NOIR Creative Co.</small>
+    <button data-view="Ayarlar">Hesap ayarları <span>→</span></button>
+    <button data-action="profile-help">Yardım ve destek <span>→</span></button>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
